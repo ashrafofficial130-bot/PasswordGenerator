@@ -12,6 +12,9 @@ while True:
     nums = int(input("numbers   1-yes/2-no  :  "))
     toks = int(input("tokens   1-yes/2-no   :    "))
     numbersPassword = int(input("size passwords : "))
+    if numbersPassword <= 0:
+        print("Size password Less than 0 !")
+        continue
     if toks == 1:
         list = list + tokens
         istrue = True
